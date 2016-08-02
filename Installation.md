@@ -2,16 +2,17 @@
 
 # Method 2
 
-## Download
+**Download**
 This method is for Linux, or for maunally updateing MMCTP.
 First download the installation files
-1. 1. MMCTP build v9.1.71. 1. 
-1. 1. Configuration folder zip
-1. 1. MMCTP manual
+1. MMCTP build v9.1.7.1
+1. Configuration folder zip
+1. MMCTP manual
 
 
 
-## 
+**Instructions**
+
 Follow the platform specific intructions on where to place
 Mac OS
 Move the MMCTP excitable and configurations folder within /Applications/MMCTP/
