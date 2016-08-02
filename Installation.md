@@ -16,14 +16,17 @@ First download the installation files
 
 **Instructions**
 
-Follow the platform specific intructions on where to place
-Mac OS
+Follow the platform specific intructions on where to place these files
+
+**Mac OS**
 Move the MMCTP excitable and configurations folder within /Applications/MMCTP/
 Install Quesa
-Windows OS
+
+**Windows OS**
 Move the MMCTP excitable and configurations folder within \Program Files\McGill Medical Physics\MMCTP\
 Install Quesa. Place the Quesa.dll file at the location : \Windows\ Quesa.dll
-Linux OS
+
+**Linux OS**
 Move the MMCTP release folder to the path: /usr/lib/MMCTP/
 Move the MMCTP configurations folder to the path: /usr/lib/MMCTP/Configurations
 Create the MMCTP settings folder, called “MMCTP-Settings” at the path: /home/yourusername/MMCTP-Settings
