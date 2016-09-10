@@ -2,10 +2,10 @@
 
 **Download**
 
-This method is for Linux, or for maunally updateing MMCTP.
+This method is for maunally updateing MMCTP.
 First download the installation files
 
-1. MMCTP build v9.1.7.1
+1. MMCTP builds for MAC or Windows
 1. Configuration folder zip
 1. MMCTP manual
 
