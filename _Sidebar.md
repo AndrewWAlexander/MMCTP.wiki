@@ -3,6 +3,6 @@
 * [License](https://github.com/AndrewWAlexander/MMCTP/wiki/License)
 
 ### Installation
-* [Overview](https://github.com/AndrewWAlexander/MMCTP/wiki/Instalation)
+* [Overview](https://github.com/AndrewWAlexander/MMCTP/wiki/Installation)
 * [Windows install](https://github.com/AndrewWAlexander/MMCTP/wiki/)
 * [MAC OS install](https://github.com/AndrewWAlexander/MMCTP/wiki/)
