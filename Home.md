@@ -12,4 +12,4 @@ For more information about MMCTP, visit the following page [MMCTP webpage](https
 
 ### Documentation
 
-MMCTP user manual [manual](https://andrewwalexander.github.io/MMCTP/download/MMCTPUsersManual.pdf)
+MMCTP user manual [click here](https://andrewwalexander.github.io/MMCTP/download/MMCTPUsersManual.pdf)
