@@ -9,3 +9,7 @@ Installation and user questions can be posted on our google [forum](https://grou
 ### Webpage
 
 For more information about MMCTP, visit the following page [MMCTP webpage](https://andrewwalexander.github.io/MMCTP/)
+
+### Documentation
+
+MMCTP user manual [manual](https://andrewwalexander.github.io/MMCTP/download/MMCTPUsersManual.pdf
