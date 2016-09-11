@@ -1,3 +1,3 @@
-## * Introduction
-** [Test](https://github.com/AndrewWAlexander/MMCTP/wiki/Installation)
-## * Installation
+### * Introduction
+* [Test](https://github.com/AndrewWAlexander/MMCTP/wiki/Installation)
+### * Installation
