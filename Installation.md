@@ -1,6 +1,6 @@
 ### Questions
 Installation and user questions can be posted on our google [forum](https://groups.google.com/forum/#!forum/mmctp)
-Source code distribution is currently limited to MMCTP course participants, research collaborators or academic uses and is licensed by McGill University. For source code inquires please contact Jan Seuntjens to request a source code license agreement.
+MMCTP is licensed by McGill University for academic uses. For commercial use of the source code, contact Jan Seuntjens to request a source code license agreement.
 
 **Download**
 
