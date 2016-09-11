@@ -1,23 +1,12 @@
 ## Manual Install
+At this point there are no Linux builds for MMCTP. 
 
-
-1. Download
-
-First download the installation files
-
-1. MMCTP builds for [MAC](https://github.com/AndrewWAlexander/MMCTP/files/395186/MAC.zip)
-1. Configuration folder zip  [Configurations.zip] https://github.com/AndrewWAlexander/MMCTP/files/395214/Configurations.zip)
-
-
+1. Download the following files
+ 1. Clone the MMCTP repository: git clone https://github.com/AndrewWAlexander/MMCTP.git
+ 1. A version of [XoJo](http://www.xojo.com/download/)
+ 1. Configuration folder [Configurations] (https://github.com/AndrewWAlexander/MMCTP/files/395214/Configurations.zip)
 
 2. Install instructions
-
-Follow the platform specific intructions on where to place these files
-
-1. **Mac OS** Move the MMCTP excitable and configurations folder within /Applications/MMCTP/
-
-
-1. **Linux OS** 
-Move the MMCTP release folder to the path: /usr/lib/MMCTP/
-Move the MMCTP configurations folder to the path: /usr/lib/MMCTP/Configurations
-Create the MMCTP settings folder, called “MMCTP-Settings” at the path: /home/yourusername/MMCTP-Settings
+ 1. Move the MMCTP release folder to the path: /usr/lib/MMCTP/
+ 1. Move the MMCTP configurations folder to the path: /usr/lib/MMCTP/Configurations
+ 1. Create the MMCTP settings folder, called “MMCTP-Settings” at the path: /home/yourusername/MMCTP-Settings
