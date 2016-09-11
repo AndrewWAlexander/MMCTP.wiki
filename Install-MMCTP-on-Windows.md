@@ -1,24 +1,13 @@
-**Download**
-
-This method is for maunally updateing MMCTP.
-First download the installation files
-
-1. MMCTP builds for MAC or Windows [click here](https://github.com/AndrewWAlexander/MMCTP/releases)
-1. Configuration folder zip
-1. MMCTP manual
-
-**Instructions**
-
-Follow the platform specific intructions on where to place these files
-
-1. **Mac OS** Move the MMCTP excitable and configurations folder within /Applications/MMCTP/
+## Manual Install
 
 
-1. **Windows OS** 
-Move the MMCTP excitable and configurations folder within \Program Files\McGill Medical Physics\MMCTP\
+1. First download the installation files
 
 
-1. **Linux OS** 
-Move the MMCTP release folder to the path: /usr/lib/MMCTP/
-Move the MMCTP configurations folder to the path: /usr/lib/MMCTP/Configurations
-Create the MMCTP settings folder, called “MMCTP-Settings” at the path: /home/yourusername/MMCTP-Settings
+ 1. MMCTP builds for [Windows](https://github.com/AndrewWAlexander/MMCTP/files/395186/Windows.zip)
+ 1. Configuration folder [Configurations.zip](https://github.com/AndrewWAlexander/MMCTP/files/395214/Configurations.zip)
+
+
+
+2. Install instructions
+ 1. Move the MMCTP excitable and configurations folder within \Program Files\McGill Medical Physics\MMCTP\
