@@ -5,7 +5,7 @@
 This method is for maunally updateing MMCTP.
 First download the installation files
 
-1. MMCTP builds for MAC or Windows
+1. MMCTP builds for MAC or Windows (https://github.com/AndrewWAlexander/MMCTP/releases)
 1. Configuration folder zip
 1. MMCTP manual
 
