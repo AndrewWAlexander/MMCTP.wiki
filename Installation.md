@@ -1,5 +1,9 @@
 # Manual Method
 
+### Questions
+Installation and user questions can be posted on our google forum
+Source code distribution is currently limited to MMCTP course participants, research collaborators or academic uses and is licensed by McGill University. For source code inquires please contact Jan Seuntjens to request a source code license agreement.
+
 **Download**
 
 This method is for maunally updateing MMCTP.
