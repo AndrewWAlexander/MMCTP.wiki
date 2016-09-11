@@ -1,7 +1,7 @@
 ## Manual Install
 
 
-**Download
+*Download
 
 First download the installation files
 
