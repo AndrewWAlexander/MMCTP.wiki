@@ -1,5 +1,6 @@
 ### Questions
-Installation and user questions can be posted on our google [forum](https://groups.google.com/forum/#!forum/mmctp)
+Installation and user questions can be posted on our google [forum](https://groups.google.com/forum/#!forum/mmctp).
+
 MMCTP is licensed by McGill University for academic uses. For commercial use of the source code, contact Jan Seuntjens to request a source code license agreement.
 
 **Download**
