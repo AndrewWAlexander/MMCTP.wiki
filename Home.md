@@ -12,8 +12,11 @@ For more information about MMCTP, visit the following page [MMCTP webpage](https
 
 ### Documentation
 
-MMCTP user manual [click here](https://andrewwalexander.github.io/MMCTP/download/MMCTPUsersManual.pdf)
-MMCTP introduction summary [click here](https://andrewwalexander.github.io/MMCTP/download/Introduction.pdf)
-MMCTP installation summary [click here](https://andrewwalexander.github.io/MMCTP/download/Installation.pdf)
-MMCTP treatment planning summary [click here](https://andrewwalexander.github.io/MMCTP/download/TPS.pdf)
+1. MMCTP user manual [click here](https://andrewwalexander.github.io/MMCTP/download/MMCTPUsersManual.pdf)
+
+1. MMCTP introduction summary [click here](https://andrewwalexander.github.io/MMCTP/download/Introduction.pdf)
+
+1. MMCTP installation summary [click here](https://andrewwalexander.github.io/MMCTP/download/Installation.pdf)
+
+1. MMCTP treatment planning summary [click here](https://andrewwalexander.github.io/MMCTP/download/TPS.pdf)
 
