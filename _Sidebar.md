@@ -4,5 +4,5 @@
 
 ### Installation
 * [Overview](https://github.com/AndrewWAlexander/MMCTP/wiki/Installation)
-* [Windows install](https://github.com/AndrewWAlexander/MMCTP/wiki/)
+* [Windows install](https://github.com/AndrewWAlexander/MMCTP/wiki/Install MMCTP on Windows)
 * [MAC OS install](https://github.com/AndrewWAlexander/MMCTP/wiki/)
