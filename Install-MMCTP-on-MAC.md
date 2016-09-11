@@ -1,7 +1,7 @@
 ## Manual Install
 
 
-*Download
+1. Download
 
 First download the installation files
 
@@ -10,15 +10,11 @@ First download the installation files
 
 
 
-**Instructions**
+2. Install instructions
 
 Follow the platform specific intructions on where to place these files
 
 1. **Mac OS** Move the MMCTP excitable and configurations folder within /Applications/MMCTP/
-
-
-1. **Windows OS** 
-Move the MMCTP excitable and configurations folder within \Program Files\McGill Medical Physics\MMCTP\
 
 
 1. **Linux OS** 
