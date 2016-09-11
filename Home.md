@@ -1,4 +1,9 @@
 Welcome to the MMCTP wiki!
 
-Visit the following page for more information
-https://andrewwalexander.github.io/MMCTP/
+MMCTP is licensed by McGill University for academic uses. For commercial use of the source code, contact Jan Seuntjens to request a source code license agreement.
+
+* Questions
+Installation and user questions can be posted on our google [forum](https://groups.google.com/forum/#!forum/mmctp).
+
+* Webpage
+For more information about MMCTP, visit the following page [MMCTP webpage](https://andrewwalexander.github.io/MMCTP/)
