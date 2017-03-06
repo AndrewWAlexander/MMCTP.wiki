@@ -8,7 +8,7 @@ Installation and user questions can be posted on our google [forum](https://grou
 
 ### Bug reporting and issues
 
-Users should post bug reports and issue on the [issues tab](https://github.com/AndrewWAlexander/MMCTP/issues).
+Users should post bug reports and issues on the [issues tab](https://github.com/AndrewWAlexander/MMCTP/issues).
 
 ### Webpage
 
