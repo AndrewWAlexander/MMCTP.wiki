@@ -6,6 +6,10 @@ MMCTP is licensed by McGill University for academic uses. For commercial use of 
 
 Installation and user questions can be posted on our google [forum](https://groups.google.com/forum/#!forum/mmctp).
 
+### Bug reporting and issues
+
+Users should post bug reports and issue on the [Issues tab](https://andrewwalexander.github.io/Issues/).
+
 ### Webpage
 
 For more information about MMCTP, visit the following page [MMCTP webpage](https://andrewwalexander.github.io/MMCTP/)
