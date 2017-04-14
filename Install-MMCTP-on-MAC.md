@@ -1,7 +1,7 @@
 ## Manual Install
 
 
-1. First download the installation files
+1. Download the installation files
  * MMCTP builds for [MAC](https://github.com/AndrewWAlexander/MMCTP/releases)
  * Configuration folder [Configurations.zip](https://github.com/AndrewWAlexander/MMCTP/files/395214/Configurations.zip)
 
