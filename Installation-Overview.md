@@ -1,3 +1,1 @@
-In the past we have provided self extracting install files for [Windows](https://andrewwalexander.github.io/MMCTP/download.html) and [MAC](https://andrewwalexander.github.io/MMCTP/download.html) platforms under method 1.
-
-However, due to those install files being a few years old, the preferred method of installing MMCTP is through manual installation for [MAC](https://github.com/AndrewWAlexander/MMCTP/wiki/Install MMCTP on Windows), [Windows](https://github.com/AndrewWAlexander/MMCTP/wiki/Install MMCTP on Windows), [Linux](https://github.com/AndrewWAlexander/MMCTP/wiki/Install MMCTP on Linux)
+The preferred method of installing MMCTP is through manual installation for [MAC](https://github.com/AndrewWAlexander/MMCTP/wiki/Install-MMCTP-on-Windows), [Windows](https://github.com/AndrewWAlexander/MMCTP/wiki/Install-MMCTP-on-Windows), [Linux](https://github.com/AndrewWAlexander/MMCTP/wiki/Install-MMCTP-on-Linux)
