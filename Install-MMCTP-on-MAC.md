@@ -2,8 +2,8 @@
 
 
 1. Download the installation files
- * MMCTP builds for [MAC](https://github.com/AndrewWAlexander/MMCTP/releases)
- * Configuration folder [Configurations.zip](https://github.com/AndrewWAlexander/MMCTP/files/395214/Configurations.zip)
+    1. MMCTP builds for [MAC](https://github.com/AndrewWAlexander/MMCTP/releases)
+    1. Configuration folder [Configurations.zip](https://github.com/AndrewWAlexander/MMCTP/files/395214/Configurations.zip)
 
 2. Install instructions
- * Move the MMCTP excitable and configurations folder within /Applications/MMCTP/
+    1. Move the MMCTP excitable and configurations folder within /Applications/MMCTP/
