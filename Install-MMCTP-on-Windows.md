@@ -17,7 +17,7 @@ There are two methods to run MMCTP on windows. The most straightforward method i
 1. Download the following
  1. Clone the MMCTP repository:  ``git clone https://github.com/AndrewWAlexander/MMCTP.git`` 
  1. A version of XoJo: [XoJo](http://www.xojo.com/download/)
- 1. The configuration folder: [Configurations] (https://github.com/AndrewWAlexander/MMCTP/files/395214/Configurations.zip)
+ 1. The configuration folder: [Configurations](https://github.com/AndrewWAlexander/MMCTP/files/395214/Configurations.zip)
  1. plink.exe
  1. pscp.exe
 2. Install instructions
