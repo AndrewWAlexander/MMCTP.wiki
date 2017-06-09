@@ -10,7 +10,7 @@ There are two methods to run MMCTP on windows. The most straightforward method i
     1. pscp.exe
 
 2. Install instructions
-    1. Move the MMCTP excitable and configurations folder within C:\Program Files\McGill Medical Physics\MMCTP\
+    1. Move the MMCTP executable and configurations folder within C:\Program Files\McGill Medical Physics\MMCTP\
     1. Move plink.exe and pscp.exe to C:\
 
 ### Source code install
