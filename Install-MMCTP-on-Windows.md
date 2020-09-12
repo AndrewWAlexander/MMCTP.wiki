@@ -6,8 +6,8 @@ There are two methods to run MMCTP on windows. The most straightforward method i
 1. Download the following
     1. MMCTP builds for [Windows](https://github.com/AndrewWAlexander/MMCTP/releases)
     1. Configuration folder [Configurations.zip](https://github.com/AndrewWAlexander/MMCTP/files/395214/Configurations.zip)
-    1. plink.exe https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
-    1. pscp.exe https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
+    1. plink.exe [available here](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
+    1. pscp.exe [available here](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
 
 2. Install instructions
     1. Move the MMCTP executable and configurations folder within C:\Program Files\McGill Medical Physics\MMCTP\
