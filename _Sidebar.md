@@ -9,5 +9,5 @@
 * [Linux OS install](https://github.com/AndrewWAlexander/MMCTP/wiki/Install-MMCTP-on-Linux)
 
 ### How to guide
-* [DOSXYZnrc Calibration](https://github.com/AndrewWAlexander/MMCTP/wiki/How-to-:-Calibrating-DOSXYZnrc-to-dose-per-MU
+* [DOSXYZnrc Calibration](https://github.com/AndrewWAlexander/MMCTP/wiki/How-to-:-Calibrating-DOSXYZnrc
 )
